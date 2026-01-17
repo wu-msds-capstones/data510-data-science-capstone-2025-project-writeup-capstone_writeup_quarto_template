@@ -1,14 +1,21 @@
 project:
-  type: manuscript
-  output-dir: _output
+  type: website
+  output-dir: .
+  render:
+    - index.qmd
   resources:
-    - "_*.qmd"
+    - Visualizations/**
+    - capstone_files/**
+    - index.qmd
 
-manuscript:
-  article: capstone.qmd
+execute:
+  enabled: false
+  freeze: auto
 
-format: 
+format:
   html:
+    toc: true
+    number-sections: true
     theme:
       light: lightly
       dark: darkly
